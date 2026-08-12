@@ -1,0 +1,22 @@
+@use "variables" as *;
+
+@mixin button {
+  display: inline-block;
+
+  padding: 12px 20px;
+
+  border: none;
+  border-radius: 6px;
+
+  font-family: $font;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: $transition;
+}
+
+
+@mixin card-shadow {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
